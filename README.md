@@ -1,35 +1,53 @@
 <p align="center">
-  <img src="assets/rd7-icon.png" alt="Logo do RD7 Manager GIT" width="112">
+  <img src="assets/rd7-icon.png" alt="Logo do RD7 Manager GIT" width="112" />
 </p>
 
-# RD7 Manager GIT
+<h1 align="center">RD7 Manager GIT + RD7HDD</h1>
 
-Aplicativo para Windows que reúne gerenciamento de repositórios GitHub, edição de código, builds e releases. A aba RD7HDD integra o armazenamento do Telegram ao Explorador de Arquivos.
+<p align="center">
+  <strong>Aplicativo desktop nativo para Windows (Rust + Tauri v2) que reúne gerenciamento completo do GitHub, disco virtual RD7HDD no Telegram, editor de código, Universal Builder e servidor MCP para agentes de IA.</strong>
+</p>
 
-[Releases](https://github.com/RD7Void/RD7-Manager-GIT/releases) · [Licença MIT](LICENSE)
+<p align="center">
+  <a href="https://rd7managergit.discloud.dev"><strong>Site Oficial</strong></a> ·
+  <a href="https://github.com/RD7Void/RD7-Manager-GIT/releases/latest"><strong>Última Release (v1.1.5)</strong></a> ·
+  <a href="LICENSE">Licença MIT</a>
+</p>
 
-## Baixar para Windows
+---
 
-| Pacote | Download |
+## Baixar para Windows (Sempre Atualizado)
+
+| Pacote | Download Direto |
 | --- | --- |
-| Instalador NSIS | [RD7 Manager GIT Setup](https://github.com/RD7Void/RD7-Manager-GIT/releases) |
-| Portátil | [RD7 Manager GIT](https://github.com/RD7Void/RD7-Manager-GIT/releases) |
-| Verificação de integridade | [SHA256SUMS.txt](https://github.com/RD7Void/RD7-Manager-GIT/releases/download/v1.1.2/SHA256SUMS.txt) |
+| **Instalador Windows (Recomendado)** | [RD7-Manager-GIT-Setup.exe](https://github.com/RD7Void/RD7-Manager-GIT/releases/latest/download/RD7-Manager-GIT-Setup.exe) |
+| **Executável Portátil** | [RD7-Manager-GIT.exe](https://github.com/RD7Void/RD7-Manager-GIT/releases/latest/download/RD7-Manager-GIT.exe) |
+| **Verificação de Integridade** | [SHA256SUMS.txt](https://github.com/RD7Void/RD7-Manager-GIT/releases/latest/download/SHA256SUMS.txt) |
 
-A versão 1.1.2 é estável para Windows x64 e corrige o travamento da interface (Not Responding) durante envios de arquivos e na navegação entre páginas, inclusive no editor de código. A versão 1.1.1 corrigiu o erro FLOOD_WAIT na aba RD7HDD. Os pacotes incluem o WebView2 offline e o instalador do WinFsp para máquinas que precisarem desses componentes.
+> O instalador encerra e remove versões anteriores automaticamente (preservando sua sessão e configurações), cria atalho na Área de Trabalho, ativa a inicialização com o Windows e inclui o WebView2 offline e o instalador do WinFsp.
 
-## Recursos
+---
 
-- **GitHub** · Explore repositórios, clone projetos e gerencie releases.
-- **Editor e builds** · Edite arquivos, execute builds e acompanhe a saída pelo aplicativo.
-- **API local e MCP** · Integre o gerenciador a ferramentas de desenvolvimento.
-- **RD7HDD** · Entre no Telegram por QR code ou telefone, escolha o nome e a letra da unidade e monte no Explorer. A montagem automática pode ser ativada nas opções.
-- **Sincronização** · Escolha as origens no Telegram e acompanhe as operações na aba Registro. O índice pode ser salvo no canal privado RD7HDD.
+## Novidades da Versão Atual (v1.1.5)
 
-A capacidade de 1 PiB exibida na unidade é virtual. A disponibilidade de arquivos depende do Telegram, da conta e da rede.
+- **Chave de Autorização exclusiva por máquina (HWID)**: validação direta via HTTPS antes de liberar o acesso ao RD7HDD e ao GitHub, impedindo compartilhamento não autorizado da chave.
+- **RD7HDD organizado por pastas**: navegue pelos seus arquivos no Telegram com estrutura de pastas e breadcrumb espelhando o HD virtual (`Z:\`), montagem priorizada ao abrir e limpeza rápida de cache/fila pendente.
+- **Interface Glass translúcida e fluida**: cards e sidebar translúcidos com `backdrop-blur` exibindo o fundo animado `GhostFibers`, animações nos botões, zero travamentos ("Not Responding") e versão instalada dinâmica.
+- **API Local e MCP com prompt pronto**: conecte ChatGPT, Claude, Cursor, Codex ou Antigravity em 1 clique copiando o prompt pronto na aba **API e MCP**.
 
-## Suporte e licença
+---
 
-[Abra uma issue](https://github.com/RD7Void/RD7-Manager-GIT/issues) para relatar um problema. Informe a versão do RD7, a versão do Windows e a etapa em que ocorreu.
+## Recursos Principais
 
-Desenvolvido por [RD7Void](https://github.com/RD7Void). Consulte o arquivo [LICENSE](LICENSE) para os termos da licença MIT.
+- **RD7HDD**: conecte seu Telegram por QR code ou telefone, escolha nome e letra da unidade e monte seu armazenamento como disco local no Windows Explorer (capacidade virtual exibida de 1 PiB; disponibilidade depende do Telegram e da rede).
+- **GitHub Workspace**: gerencie repositórios públicos e privados, edite arquivos remotos, clone projetos e publique releases com binários.
+- **Editor de Código & Universal Builder**: destaque de sintaxe, auto-save, preview Markdown e detecção/compilação automática para Rust, Node/TS, Python, Go, C++, .NET e Flutter.
+- **API Local & MCP (`127.0.0.1:4770/mcp`)**: controle o painel diretamente por agentes de IA via HTTP JSON-RPC 2.0 ou REST.
+
+---
+
+## Suporte e Licença
+
+[Abra uma issue](https://github.com/RD7Void/RD7-Manager-GIT/issues) informando a versão do RD7, a versão do Windows e os passos para reproduzir.
+
+Desenvolvido por **[RD7Void](https://github.com/RD7Void)** · [Licença MIT](LICENSE).

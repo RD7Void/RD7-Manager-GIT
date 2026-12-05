@@ -14,9 +14,9 @@ Aplicativo para Windows que reúne gerenciamento de repositórios GitHub, ediç�
 | --- | --- |
 | Instalador NSIS | [RD7 Manager GIT Setup](https://github.com/RD7Void/RD7-Manager-GIT/releases) |
 | Portátil | [RD7 Manager GIT](https://github.com/RD7Void/RD7-Manager-GIT/releases) |
-| Verificação de integridade | [SHA256SUMS.txt](https://github.com/RD7Void/RD7-Manager-GIT/releases/download/v1.1.1/SHA256SUMS.txt) |
+| Verificação de integridade | [SHA256SUMS.txt](https://github.com/RD7Void/RD7-Manager-GIT/releases/download/v1.1.2/SHA256SUMS.txt) |
 
-A versão 1.1.1 é estável para Windows x64 e corrige o erro FLOOD_WAIT na aba RD7HDD. Os pacotes incluem o WebView2 offline e o instalador do WinFsp para máquinas que precisarem desses componentes.
+A versão 1.1.2 é estável para Windows x64 e corrige o travamento da interface (Not Responding) durante envios de arquivos e na navegação entre páginas, inclusive no editor de código. A versão 1.1.1 corrigiu o erro FLOOD_WAIT na aba RD7HDD. Os pacotes incluem o WebView2 offline e o instalador do WinFsp para máquinas que precisarem desses componentes.
 
 ## Recursos
 
